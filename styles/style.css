@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .page {
   color: var(--text-color, #f1b2ce);
   font-family: var(--page-font, monospace);
@@ -245,4 +246,10 @@
   .article-list_type_obstacles {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+=======
+/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
+
+.page {
+  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+>>>>>>> 3d8836e9e057ccfddfbe28f5fe97fa87067a6ea3
 }
